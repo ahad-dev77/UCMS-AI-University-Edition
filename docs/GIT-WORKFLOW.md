@@ -15,3 +15,6 @@ New features and changes can be developed in separate branches.
 The project is hosted on GitHub.
 
 Repository: https://github.com/ahad-dev77/UCMS-AI-University-Edition
+## Development Practice
+
+Changes are tested on a separate feature branch before merging into the main branch.
